@@ -1,23 +1,23 @@
 const FotosFondo = [
-"https://images.unsplash.com/photo-1792531716040-1afd04bdec29?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+"https://images.unsplash.com/photo-1792771317669-c1db8d62f981?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
 
-"https://images.unsplash.com/photo-1796115605315-966213087315?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+"https://images.unsplash.com/photo-1796002151428-efb9010708e2?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
 
-"https://images.unsplash.com/photo-1795352634532-d2dfb08173b1?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+"https://images.unsplash.com/photo-1795295773150-86ea3ee44659?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
 
-"https://images.unsplash.com/photo-1794507903887-e29b880e788c?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+"https://images.unsplash.com/photo-1790259753897-4d3e9a210c21?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
 
-"https://images.unsplash.com/photo-1796120790086-9e29981ce62b?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+"https://images.unsplash.com/photo-1795952590100-0d9e99b82082?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
 
-"https://images.unsplash.com/photo-1729729391116-2d9726133674?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+"https://images.unsplash.com/photo-1795811047215-a11969d6844a?q=80&w=997&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
 
-"https://images.unsplash.com/photo-1795280172615-af7fe02b8823?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+"https://images.unsplash.com/photo-1787537617772-9bc8f269b3c5?q=80&w=1480&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
 
-"https://images.unsplash.com/photo-1795348782038-bbbc9c62e31f?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+"https://images.unsplash.com/photo-1776158249844-3ad6eae3aa64?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
 
-"https://images.unsplash.com/photo-1790789655397-1bb011fa75e7?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+"https://images.unsplash.com/photo-1789815828993-efb7d4c02794?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
 
-"https://images.unsplash.com/photo-1793042251637-05eb35d67a65?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"  
+"https://images.unsplash.com/photo-1783763625078-e015b4b42a92?q=80&w=963&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"  
 
 ];
 
@@ -31,3 +31,4 @@ function cambiarFondo() {Math.floor(Math.random() * FotosFondo.length);
 cambiarFondo();
 
 setInterval(cambiarFondo, 7000);
+
