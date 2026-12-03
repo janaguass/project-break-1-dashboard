@@ -13,19 +13,19 @@ function actualizarReloj() {
 
   function frasesTramos(totalMinutos) {
     if (totalMinutos >= 0 && totalMinutos < 420) {
-      return "¿Qué horas son estas de llegar?";
+      return "¡Ni que fuera esto una discoteca!";
     } else if (totalMinutos >= 420 && totalMinutos < 649) {
-      return "A ver, que me pongo las gafas y empezamos.";
+      return "Yo sin mi café no soy persona.";
     } else if (totalMinutos >= 649 && totalMinutos < 768) {
-      return "A estas horas ya se huele a plato combinadito y siesta.";
+      return "¡Que tengo hambre, coño!";
     } else if (totalMinutos >= 768 && totalMinutos < 887) {
-      return "No estoy enfadado, estoy haciendo la digestión.";
+      return "¡Un poquito de por favor, que estoy intentando dormir!";
     } else if (totalMinutos >= 888 && totalMinutos < 1006) {
-      return "A ver qué pasa aquí, que esto se anima.";
+      return "¿Una meriendita o qué?";
     } else if (totalMinutos >= 1007 && totalMinutos < 1145) {
-      return "Se cierra el chiringuito laboral... o casi.";
+      return "Cierra al salir!";
     } else {
-      return "¡Hasta mañana, si Dios quiere y el Wi-Fi aguanta!";
+      return "¡Buenas noches y buena suerte... y si no, a dormir!";
     }
   }
 
