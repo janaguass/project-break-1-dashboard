@@ -1,21 +1,55 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi primer proyecto en el Bootcamp de FullStack</title>
-<link rel="stylesheet" href="css/reset.css">
-<link rel="stylesheet" href="css/styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi primer proyecto en el Bootcamp de FullStack</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/clock.css">
+  <link rel="stylesheet" href="css/password.css">
 </head>
 <body>
-<div class="container">
-  <div class="clock-container">
-    <div class="clock" id="clock"></div>
-    <div class="day" id="day"></div>
-    <div class="message" id="message"></div>
-  </div>
-<script src="js/background.js"></script>
-<script src="js/clock.js"></script>
+  <header class="top-nav">
+    <nav>
+      <a href="index.html">Dashboard</a>
+      <a href="pages/clock.html">Reloj</a>
+      <a href="pages/password.html">Contraseñas</a>
+      <a href="pages/links.html">Links</a>
+      <a href="pages/weather.html">Tiempo</a>
+    </nav>
+  </header>
+
+  <main class="main">
+    <div class="container">
+      <!--Reloj -->
+      <section class="clock-container card">
+        <div class="clock" id="clock"></div>
+        <div class="day" id="day"></div>
+        <div class="message" id="message"></div>
+      </section>
+
+      <!-- Contraseñas -->
+      <section class="pswd card" id="pswd">
+        <div class="title">
+          <h2>Crea tu contraseña segura</h2>
+        </div>
+        <div id="passwordForm" class="passwordForm">
+          <label for="length">Número de caracteres:</label>
+          <input type="number" id="length" name="length" min="12" max="50" value="12">
+          <button type="button" id="generateBtn">Generar contraseña</button>
+          <div id="passwordResult" class="passwordResult">
+            Contraseña generada: <span id="generatedPassword"></span>
+          </div>
+        </div>
+      </section>
+    </div>
+    <!-- Links -->
+     <!-- Tiempo -->
+  </main>
+
+  <script src="js/background.js"></script>
+  <script src="js/clock.js"></script>
+  <script src="js/password.js"></script>
 </body>
 </html>
-
