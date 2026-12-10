@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mis enlaces de interés</title>
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/links.css">
+</head>
+<body>
+  <header class="top-nav">
+    <nav>
+      <a href="../index.html">← Volver al Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="main">
+    <div class="container container--single">
+      <section class="list-container card">
+        <div class="list">
+          <div class="title">
+            <h2>Añade tu enlace de interés</h2>
+          </div>
+          <div class="input-container">
+            <input type="text" id="name-input" placeholder="Nombre de tu enlace" required>
+            <input type="text" id="url-input" placeholder="Pega aquí la URL" required>
+            <button type="button" id="add-link-button" class="add-link-button">Añadir enlace</button>
+          </div>
+          <ul id="links-container" class="links-container"></ul>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="../js/background.js"></script>
+  <script src="../js/links.js"></script>
+</body>
+</html>

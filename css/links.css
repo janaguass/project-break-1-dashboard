@@ -1,0 +1,109 @@
+.list .title {
+  margin-bottom: 1.25rem;
+  text-align: center;
+}
+
+.list .title h2 {
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+
+.input-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.input-container input[type="text"] {
+  width: 100%;
+  padding: 0.65rem 0.85rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-card);
+  background: var(--bg-input);
+  color: var(--text-main);
+  font-size: 0.95rem;
+}
+
+.input-container input[type="text"]::placeholder {
+  color: var(--text-muted);
+  opacity: 0.75;
+}
+
+.input-container input[type="text"]:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.add-link-button {
+  padding: 0.75rem 1rem;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: var(--accent);
+  color: #0f172a;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.add-link-button:hover {
+  background: var(--accent-hover);
+}
+
+.add-link-button:active {
+  transform: scale(0.99);
+}
+
+.links-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.link-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.65rem 0.85rem;
+  border-radius: var(--radius-sm);
+  background: rgba(15, 23, 42, 0.55);
+  border: 1px solid var(--border-divider);
+}
+
+.link-item a {
+  color: var(--text-main);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.link-item a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.delete-link-btn {
+  flex-shrink: 0;
+  padding: 0.35rem 0.65rem;
+  border-radius: 8px;
+  border: 1px solid rgba(248, 113, 113, 0.4);
+  background: rgba(239, 68, 68, 0.16);
+  color: #fca5a5;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.delete-link-btn:hover {
+  background: rgba(239, 68, 68, 0.32);
+  color: #ffffff;
+}
