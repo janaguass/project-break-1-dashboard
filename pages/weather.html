@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tiempo — Dashboard</title>
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/weather.css" />
+</head>
+<body>
+  <header class="top-nav">
+    <nav aria-label="Navegación principal">
+      <a href="../index.html">Dashboard</a>
+      <a href="./clock.html">Reloj</a>
+      <a href="./weather.html" aria-current="page">Tiempo</a>
+      <a href="./password.html">Contraseñas</a>
+      <a href="./links.html">Enlaces</a>
+    </nav>
+  </header>
+
+  <main class="container container--single">
+    <section class="card weather-section" aria-label="Información meteorológica">
+      <div class="weather">
+        <div id="currentWeather" class="currentWeather">
+          <p>Cargando el tiempo...</p>
+        </div>
+        <ul id="forecastWeather" class="forecastWeather"></ul>
+      </div>
+    </section>
+  </main>
+  <script src="../js/background.js"></script>
+  <script src="../js/config.js"></script>
+  <script src="../js/weather.js"></script>
+</body>
+</html>

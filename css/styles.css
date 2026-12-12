@@ -1,3 +1,9 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 :root {
   --bg-card: rgba(15, 23, 42, 0.68);
   --bg-input: rgba(30, 41, 59, 0.85);
@@ -14,6 +20,7 @@
 }
 
 body {
+  margin: 0;
   min-height: 100vh;
   background-size: cover;
   background-repeat: no-repeat;
@@ -53,18 +60,26 @@ body {
 .container {
   min-height: calc(100vh - 4.5rem);
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 480px));
+  grid-template-columns: repeat(2, minmax(0, 480px));
   justify-content: center;
-  align-content: center;
+  align-content: start;
   gap: 1.5rem;
   padding: 1.5rem;
 }
 
+.col-group {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  min-width: 0;
+}
+
 .container--single {
-  grid-template-columns: minmax(300px, 480px);
+  grid-template-columns: minmax(0, 480px);
 }
 
 .card {
+  min-width: 0;
   width: 100%;
   padding: 2rem 2.25rem;
   border-radius: var(--radius-card);
@@ -73,4 +88,10 @@ body {
   border: 1px solid var(--border-card);
   color: var(--text-main);
   box-shadow: var(--shadow-card);
+}
+
+@media (max-width: 820px) {
+  .container {
+    grid-template-columns: minmax(0, 480px);
+  }
 }

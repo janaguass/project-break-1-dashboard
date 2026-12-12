@@ -10,24 +10,24 @@ function actualizarReloj() {
   const segundos = String(fechaHoy.getSeconds()).padStart(2, "0");
 
   const minutosTotales = fechaHoy.getHours() * 60 + fechaHoy.getMinutes();
-
-  function frasesTramos(totalMinutos) {
-    if (totalMinutos >= 0 && totalMinutos < 420) {
-      return "¡Ni que fuera esto una discoteca!";
-    } else if (totalMinutos >= 420 && totalMinutos < 649) {
-      return "Yo sin mi café no soy persona.";
-    } else if (totalMinutos >= 649 && totalMinutos < 768) {
-      return "¡Que tengo hambre, coño!";
-    } else if (totalMinutos >= 768 && totalMinutos < 887) {
-      return "¡Un poquito de por favor, que estoy intentando dormir!";
-    } else if (totalMinutos >= 888 && totalMinutos < 1006) {
-      return "¿Una meriendita o qué?";
-    } else if (totalMinutos >= 1007 && totalMinutos < 1145) {
-      return "Cierra al salir!";
-    } else {
-      return "¡Buenas noches y buena suerte... y si no, a dormir!";
-    }
+  
+function frasesTramos(totalMinutos) {
+  if (totalMinutos >= 1 && totalMinutos <= 420) {
+    return "¡Ni que fuera esto una discoteca!";
+  } else if (totalMinutos >= 421 && totalMinutos <= 720) {
+    return "Yo sin mi café no soy persona.";
+  } else if (totalMinutos >= 721 && totalMinutos <= 840) {
+    return "¡Que tengo hambre, coño!";
+  } else if (totalMinutos >= 841 && totalMinutos <= 960) {
+    return "¡Un poquito de por favor, que estoy intentando dormir la siesta!";
+  } else if (totalMinutos >= 961 && totalMinutos <= 1080) {
+    return "¿Una meriendita o qué?";
+  } else if (totalMinutos >= 1081 && totalMinutos <= 1320) {
+    return "Cierra al salir!";
+  } else {
+    return "¡Buenas noches y buena suerte... y si no, a dormir!";
   }
+}
 
   const fraseActual = frasesTramos(minutosTotales);
 
