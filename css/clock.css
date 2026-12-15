@@ -14,7 +14,7 @@
   font-size: clamp(2.6rem, 7vw, 4rem);
   font-weight: 700;
   letter-spacing: 0.06em;
-  font-variant-numeric: tabular-nums;
+  font-variant-numeric: tabular-nums; /* Para que los números tengan el mismo ancho y no cambien en cada segundo */
   line-height: 1.1;
   margin-bottom: 1.1rem;
 }

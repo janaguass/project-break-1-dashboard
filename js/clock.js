@@ -1,3 +1,4 @@
+//Devuelve una frase distinta segun los minutos transcurridos desde las 00:00 horas. Lo hago así porque es mas facil de comparar entre minutos que entre horas y minutos. Por ejemplo, 7:00 AM son 420 minutos desde las 00:00 horas, y 12:00 PM son 720 minutos desde las 00:00 horas.
 function frasesTramos(totalMinutos) {
   if (totalMinutos >= 1 && totalMinutos <= 420) {
     return "¡Ni que fuera esto una discoteca!";
@@ -16,9 +17,11 @@ function frasesTramos(totalMinutos) {
   }
 }
 
+//Lee la fecha y hora actuales y actualiza el DOM
 function actualizarReloj() {
   const fechaHoy = new Date();
 
+//padStart asegura dos dígitos, getMonth empieza en 0, por eso sumo 1
   const dia = String(fechaHoy.getDate()).padStart(2, "0");
   const mes = String(fechaHoy.getMonth() + 1).padStart(2, "0");
   const anio = fechaHoy.getFullYear();
@@ -30,6 +33,7 @@ function actualizarReloj() {
   const minutos = String(minutosNum).padStart(2, "0");
   const segundos = String(fechaHoy.getSeconds()).padStart(2, "0");
 
+// Esto convierte la hora actual a minutos del día; a las 00:00 usa 1440 para entrar en el último tramo
   let minutosTotales = horasNum * 60 + minutosNum;
   if (horasNum === 0 && minutosNum === 0) {
     minutosTotales = 1440;
@@ -41,6 +45,7 @@ function actualizarReloj() {
   const diaEl = document.getElementById("day");
   const mensajeEl = document.getElementById("message");
 
+//Comprueba si los elementos existen antes de intentar actualizar su contenido
   if (relojEl) {
     relojEl.textContent = `${horas}:${minutos}:${segundos}`;
   }
@@ -51,6 +56,6 @@ function actualizarReloj() {
     mensajeEl.textContent = fraseActual;
   }
 }
-
+// Ejecuta al cargar para mostrar la hora sin esperar un segundo y luego cada 1000 ms
 actualizarReloj();
 setInterval(actualizarReloj, 1000);

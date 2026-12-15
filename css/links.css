@@ -81,7 +81,7 @@
   font-size: 0.95rem;
   font-weight: 500;
   overflow: hidden;
-  text-overflow: ellipsis;
+  text-overflow: ellipsis; /* Para que el texto se corte con puntos suspensivos si es demasiado largo */
   white-space: nowrap;
 }
 

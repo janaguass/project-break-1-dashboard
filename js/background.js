@@ -22,13 +22,16 @@ const FotosFondo = [
 ];
 
 console.log(FotosFondo.length);
-
+// Selecciona una imagen aleatoria del array y la asigna al fondo del body
 function cambiarFondo() {
   const indiceAleatorio = Math.floor(Math.random() * FotosFondo.length);
   const urlImagen = FotosFondo[indiceAleatorio];
   document.body.style.backgroundImage = `url(${urlImagen})`;
 }
+
+// Ejecuta una vez al cargar la página para mostrar fondo de inmediato
 cambiarFondo();
 
+// Cambia la imagen de fondo automáticamente cada 7 segundos
 setInterval(cambiarFondo, 7000);
 
