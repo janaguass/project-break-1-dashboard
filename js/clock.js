@@ -1,16 +1,3 @@
-function actualizarReloj() {
-  const fechaHoy = new Date();
-
-  const dia = String(fechaHoy.getDate()).padStart(2, "0");
-  const mes = String(fechaHoy.getMonth() + 1).padStart(2, "0");
-  const anio = fechaHoy.getFullYear();
-
-  const horas = String(fechaHoy.getHours()).padStart(2, "0");
-  const minutos = String(fechaHoy.getMinutes()).padStart(2, "0");
-  const segundos = String(fechaHoy.getSeconds()).padStart(2, "0");
-
-  const minutosTotales = fechaHoy.getHours() * 60 + fechaHoy.getMinutes();
-  
 function frasesTramos(totalMinutos) {
   if (totalMinutos >= 1 && totalMinutos <= 420) {
     return "¡Ni que fuera esto una discoteca!";
@@ -28,6 +15,25 @@ function frasesTramos(totalMinutos) {
     return "¡Buenas noches y buena suerte... y si no, a dormir!";
   }
 }
+
+function actualizarReloj() {
+  const fechaHoy = new Date();
+
+  const dia = String(fechaHoy.getDate()).padStart(2, "0");
+  const mes = String(fechaHoy.getMonth() + 1).padStart(2, "0");
+  const anio = fechaHoy.getFullYear();
+
+  const horasNum = fechaHoy.getHours();
+  const minutosNum = fechaHoy.getMinutes();
+
+  const horas = String(horasNum).padStart(2, "0");
+  const minutos = String(minutosNum).padStart(2, "0");
+  const segundos = String(fechaHoy.getSeconds()).padStart(2, "0");
+
+  let minutosTotales = horasNum * 60 + minutosNum;
+  if (horasNum === 0 && minutosNum === 0) {
+    minutosTotales = 1440;
+  }
 
   const fraseActual = frasesTramos(minutosTotales);
 

@@ -8,6 +8,15 @@ function formatearIcono(iconUrl) {
   return iconUrl.startsWith("//") ? `https:${iconUrl}` : iconUrl;
 }
 
+function mostrarErrorTiempo() {
+  if (currentWeatherEl) {
+    currentWeatherEl.innerHTML = `<p>No se puede mostrar la información meteorológica en estos momentos.</p>`;
+  }
+  if (forecastWeatherEl) {
+    forecastWeatherEl.innerHTML = "";
+  }
+}
+
 async function obtenerTiempo(city = DEFAULT_CITY) {
   const url = `https://api.weatherapi.com/v1/forecast.json?key=${API_KEY}&q=${encodeURIComponent(city)}&aqi=no`;
 
@@ -25,6 +34,7 @@ async function obtenerTiempo(city = DEFAULT_CITY) {
     return data;
   } catch (error) {
     console.error("No se pudo obtener el tiempo:", error);
+    mostrarErrorTiempo();
   }
 }
 

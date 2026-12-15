@@ -23,10 +23,10 @@ const FotosFondo = [
 
 console.log(FotosFondo.length);
 
-function cambiarFondo() {Math.floor(Math.random() * FotosFondo.length);
-    const indiceAleatorio = Math.floor(Math.random() * FotosFondo.length);
-    const urlImagen = FotosFondo[indiceAleatorio];
-    document.body.style.backgroundImage = `url(${urlImagen})`;
+function cambiarFondo() {
+  const indiceAleatorio = Math.floor(Math.random() * FotosFondo.length);
+  const urlImagen = FotosFondo[indiceAleatorio];
+  document.body.style.backgroundImage = `url(${urlImagen})`;
 }
 cambiarFondo();
 
