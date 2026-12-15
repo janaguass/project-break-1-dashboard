@@ -1,3 +1,4 @@
+const WEATHER_API_KEY = "551c4e3dee114000ac4114709261212";
 const API_KEY = typeof WEATHER_API_KEY !== "undefined" ? WEATHER_API_KEY : "";
 const DEFAULT_CITY = "Barcelona";
 
